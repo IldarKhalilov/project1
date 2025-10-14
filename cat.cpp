@@ -1,16 +1,11 @@
 #include "cat.h"
-#include "animal.h"
+#include <iostream>
 
-Cat::Cat(const string& name, unsigned age) : Animal(name, age)
+Cat::Cat(string c_name, unsigned c_age) : Animal(c_name, c_age)
 {
 }
 
-string Cat::Say()
+void Cat::Say()
 {
-    return "Meow.";
-}
-
-string Cat::getName()
-{
-    return name;
+    std::cout << "Meow.";
 }

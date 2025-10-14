@@ -6,11 +6,10 @@ using namespace std;
 
 class Animal
 {
-protected:
 public:
-    int age;
+    unsigned age;
     string name;
-    virtual string Say();
-    Animal(const string& name, unsigned age);
-    virtual ~Animal();
+public:
+    virtual void Say() = 0;
+    Animal(string a_name, unsigned a_age);
 };

@@ -1,11 +1,11 @@
 #include "dog.h"
-#include "animal.h"
+#include <iostream>
 
-Dog::Dog(const string& name, unsigned age) : Animal(name, age)
+Dog::Dog(string d_name, unsigned d_age) : Animal(d_name, d_age)
 {
 }
 
-string Dog::Say()
+void Dog::Say()
 {
-    return "Gaw.";
+    std::cout << "Gaw.";
 }

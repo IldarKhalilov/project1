@@ -1,10 +1,9 @@
 #pragma once
 #include "animal.h"
 
-class Cat : Animal
+class Cat : public Animal
 {
 public:
-    Cat(const string& name, unsigned age);
-    string Say();
-    string getName();
+    Cat(string c_name, unsigned c_age);
+    void Say() override;
 };
